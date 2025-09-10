@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: whitesmoke;
+}
+
+h1{
+    color: #04f046;
+}
+
+.contenitorePrincipale {
+    display: flex;
+
+    width: 60wv;
+    height: 60hv;
+    margin: 10px auto;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 400px;
+    height: 200px;
+}
+.testoCard
+
+img{
+    max-width: 90px;
+}
